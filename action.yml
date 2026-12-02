@@ -40,7 +40,7 @@ inputs:
     default: '.'
 runs:
   using: 'docker'
-  image: 'docker://ghcr.io/reviewdog/action-markdownlint:v0.34.1@sha256:8f563c65dd3f0ad029ecd901ad000676727ff6d31a52c1d528b363fa533573d9'
+  image: 'docker://ghcr.io/reviewdog/action-markdownlint:v0.34.2@sha256:f336add979848aa734f8f3e2bbcf082bfc650e798ef505cf8321087f9bb9a1c3'
 branding:
   icon: 'zoom-in'
   color: 'purple'
